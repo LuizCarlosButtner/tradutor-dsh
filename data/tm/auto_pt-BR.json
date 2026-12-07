@@ -1,0 +1,10 @@
+[
+  {
+    "source": "# Installation\n\nRun `npm install @deepseek/harness` to install.\n\nThen configure your environment:\n\n```json\n{\n  \"model\": \"deepseek-chat\",\n  \"api_key\": \"${DEEPSEEK_API_KEY}\"\n}\n```\n\n## Authentication\n\nThe application persists authentication state between browser contexts\nusing `storageState`. See the [official docs](https://docs.example.com/auth).\n\n### Environment Variables\n\nSet the following variables:\n\n- `DEEPSEEK_API_KEY` — your API key\n- `NODE_ENV` — production or development\n\n```bash\nexport DEEPSEEK_API_KEY=your_key_here\nexport NODE_ENV=production\n```\n\n## Usage\n\n```python\nfrom harness import Translator\n\ntranslator = Translator()\nresult = translator.translate(\"Hello world\")\n```\n\n> **Note**: Make sure to configure your {{API_KEY}} before running.\n",
+    "translation": "# Instalação\n\nExecute `npm install @deepseek/harness` para instalar.\n\nEm seguida, configure seu ambiente:\n\n```json\n{\n \"model\": \"deepseek-chat\",\n \"api_key\": \"${DEEPSEEK_API_KEY}\"\n}\n```\n\n## Autenticação\n\nA aplicação persiste o estado de autenticação entre contextos de navegador\nusando `storageState`. Consulte a [documentação oficial](https://docs.example.com/auth).\n\n### Variáveis de Ambiente\n\nDefina as seguintes variáveis:\n\n- `DEEPSEEK_API_KEY` — sua chave de API\n- `NODE_ENV` — produção ou desenvolvimento\n\n```bash\nexport DEEPSEEK_API_KEY=your_key_here\nexport NODE_ENV=production\n```\n\n## Uso\n\n```python\nfrom harness import Translator\n\ntranslator = Translator()\nresult = translator.translate(\"Hello world\")\n```\n\n> **Nota**: Certifique-se de configurar seu {{API_KEY}} antes de executar.\n```\n```\n```\n```\n```\n```\nhttps://docs.example.com/auth\n",
+    "source_lang": "auto",
+    "target_lang": "pt-BR",
+    "created_at": 1789344700.005118,
+    "usage_count": 0
+  }
+]

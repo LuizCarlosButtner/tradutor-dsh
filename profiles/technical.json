@@ -1,0 +1,7 @@
+{
+  "name": "technical",
+  "tone": "technical",
+  "strategy": "technical",
+  "terminology_mode": "strict",
+  "additional_instructions": "Preserve all technical terms. Prioritize precision over fluency. Keep acronyms unchanged."
+}

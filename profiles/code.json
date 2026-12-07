@@ -1,0 +1,8 @@
+{
+  "name": "code",
+  "tone": "technical",
+  "strategy": "code",
+  "terminology_mode": "strict",
+  "preserve_code": true,
+  "additional_instructions": "Only translate comments and string literals. Never modify code logic, variable names, or function names."
+}

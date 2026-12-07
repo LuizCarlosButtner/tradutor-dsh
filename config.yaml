@@ -1,0 +1,33 @@
+translation:
+  source_language: auto
+  target_language: pt-BR
+
+  preserve:
+    markdown: true
+    code: true
+    urls: true
+    placeholders: true
+
+  terminology:
+    mode: strict
+    dictionaries_path: ./dictionaries
+
+  validation:
+    enabled: true
+    repair_attempts: 2
+
+  cache:
+    enabled: true
+    path: ./data/cache
+
+  memory:
+    enabled: true
+    path: ./data/tm
+
+provider:
+  name: deepseek
+  api_key: ${DEEPSEEK_API_KEY}
+  model: deepseek-chat
+  base_url: https://api.deepseek.com/v1
+  timeout: 60
+  max_retries: 3

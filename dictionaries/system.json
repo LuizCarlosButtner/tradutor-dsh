@@ -1,0 +1,632 @@
+{
+  "button": {
+    "translation": "botão",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["buttons"]
+  },
+  "click": {
+    "translation": "clicar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["clicked", "clicking"]
+  },
+  "file": {
+    "translation": "arquivo",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["files"]
+  },
+  "folder": {
+    "translation": "pasta",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["folders", "directory", "directories"]
+  },
+  "save": {
+    "translation": "salvar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["saved", "saving"]
+  },
+  "delete": {
+    "translation": "excluir",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["deleted", "deleting"]
+  },
+  "search": {
+    "translation": "pesquisar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["searching"]
+  },
+  "settings": {
+    "translation": "configurações",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["preferences", "options"]
+  },
+  "user": {
+    "translation": "usuário",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["users"]
+  },
+  "password": {
+    "translation": "senha",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["passwords"]
+  },
+  "login": {
+    "translation": "login",
+    "type": "action",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["log in", "sign in", "signin"]
+  },
+  "logout": {
+    "translation": "logout",
+    "type": "action",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["log out", "sign out", "signout"]
+  },
+  "email": {
+    "translation": "e-mail",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["e-mail", "emails"]
+  },
+  "download": {
+    "translation": "download",
+    "type": "action",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["downloads", "downloading"]
+  },
+  "upload": {
+    "translation": "upload",
+    "type": "action",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["uploads", "uploading"]
+  },
+  "link": {
+    "translation": "link",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["links", "hyperlink", "hyperlinks"]
+  },
+  "menu": {
+    "translation": "menu",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["menus"]
+  },
+  "page": {
+    "translation": "página",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["pages"]
+  },
+  "home": {
+    "translation": "início",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["home page", "homepage"]
+  },
+  "back": {
+    "translation": "voltar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "next": {
+    "translation": "próximo",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "previous": {
+    "translation": "anterior",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["prev"]
+  },
+  "close": {
+    "translation": "fechar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["closing"]
+  },
+  "open": {
+    "translation": "abrir",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["opening"]
+  },
+  "edit": {
+    "translation": "editar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["editing"]
+  },
+  "copy": {
+    "translation": "copiar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["copying"]
+  },
+  "paste": {
+    "translation": "colar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["pasting"]
+  },
+  "undo": {
+    "translation": "desfazer",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "redo": {
+    "translation": "refazer",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "help": {
+    "translation": "ajuda",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "about": {
+    "translation": "sobre",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "error": {
+    "translation": "erro",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["errors"]
+  },
+  "warning": {
+    "translation": "aviso",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["warnings"]
+  },
+  "success": {
+    "translation": "sucesso",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "loading": {
+    "translation": "carregando",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": []
+  },
+  "retry": {
+    "translation": "tentar novamente",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["retrying"]
+  },
+  "cancel": {
+    "translation": "cancelar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["canceling", "cancelling"]
+  },
+  "confirm": {
+    "translation": "confirmar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["confirming", "confirmation"]
+  },
+  "submit": {
+    "translation": "enviar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["submitting", "submission"]
+  },
+  "update": {
+    "translation": "atualizar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["updating", "updates"]
+  },
+  "remove": {
+    "translation": "remover",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["removing"]
+  },
+  "add": {
+    "translation": "adicionar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["adding"]
+  },
+  "create": {
+    "translation": "criar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["creating", "creation"]
+  },
+  "select": {
+    "translation": "selecionar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["selecting", "selection"]
+  },
+  "enable": {
+    "translation": "habilitar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["enabling", "enabled"]
+  },
+  "disable": {
+    "translation": "desabilitar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["disabling", "disabled"]
+  },
+  "toggle": {
+    "translation": "alternar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["toggling"]
+  },
+  "expand": {
+    "translation": "expandir",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["expanding"]
+  },
+  "collapse": {
+    "translation": "recolher",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["collapsing"]
+  },
+  "refresh": {
+    "translation": "atualizar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["refreshing"]
+  },
+  "share": {
+    "translation": "compartilhar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["sharing"]
+  },
+  "export": {
+    "translation": "exportar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["exporting"]
+  },
+  "import": {
+    "translation": "importar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["importing"]
+  },
+  "filter": {
+    "translation": "filtrar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["filtering", "filters"]
+  },
+  "sort": {
+    "translation": "ordenar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["sorting"]
+  },
+  "view": {
+    "translation": "visualizar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["viewing"]
+  },
+  "preview": {
+    "translation": "pré-visualizar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["previewing"]
+  },
+  "publish": {
+    "translation": "publicar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["publishing"]
+  },
+  "draft": {
+    "translation": "rascunho",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["drafts"]
+  },
+  "archive": {
+    "translation": "arquivar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["archiving", "archived"]
+  },
+  "restore": {
+    "translation": "restaurar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["restoring"]
+  },
+  "bookmark": {
+    "translation": "favorito",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["bookmarks", "bookmarked"]
+  },
+  "notification": {
+    "translation": "notificação",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["notifications"]
+  },
+  "message": {
+    "translation": "mensagem",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["messages"]
+  },
+  "comment": {
+    "translation": "comentário",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["comments"]
+  },
+  "reply": {
+    "translation": "responder",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["replies", "replying"]
+  },
+  "forward": {
+    "translation": "encaminhar",
+    "type": "action",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["forwarding"]
+  },
+  "attachment": {
+    "translation": "anexo",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["attachments"]
+  },
+  "template": {
+    "translation": "template",
+    "type": "concept",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["templates"]
+  },
+  "dashboard": {
+    "translation": "dashboard",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["dashboards"]
+  },
+  "widget": {
+    "translation": "widget",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["widgets"]
+  },
+  "tooltip": {
+    "translation": "tooltip",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["tooltips"]
+  },
+  "dropdown": {
+    "translation": "dropdown",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["dropdowns", "drop-down", "drop down"]
+  },
+  "checkbox": {
+    "translation": "checkbox",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["checkboxes"]
+  },
+  "input": {
+    "translation": "entrada",
+    "type": "concept",
+    "locked": false,
+    "context": ["general", "form"],
+    "aliases": ["inputs"]
+  },
+  "output": {
+    "translation": "saída",
+    "type": "concept",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["outputs"]
+  },
+  "header": {
+    "translation": "cabeçalho",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["headers"]
+  },
+  "footer": {
+    "translation": "rodapé",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["footers"]
+  },
+  "sidebar": {
+    "translation": "barra lateral",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["sidebars", "side bar"]
+  },
+  "breadcrumb": {
+    "translation": "breadcrumb",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["breadcrumbs"]
+  },
+  "tab": {
+    "translation": "aba",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["tabs"]
+  },
+  "modal": {
+    "translation": "modal",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["modals"]
+  },
+  "popup": {
+    "translation": "popup",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["popups", "pop-up", "pop up"]
+  },
+  "banner": {
+    "translation": "banner",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["banners"]
+  },
+  "avatar": {
+    "translation": "avatar",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["avatars"]
+  },
+  "icon": {
+    "translation": "ícone",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["icons"]
+  },
+  "badge": {
+    "translation": "badge",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["badges"]
+  },
+  "tag": {
+    "translation": "tag",
+    "type": "ui_element",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["tags"]
+  },
+  "label": {
+    "translation": "rótulo",
+    "type": "ui_element",
+    "locked": false,
+    "context": ["general"],
+    "aliases": ["labels"]
+  },
+  "placeholder": {
+    "translation": "placeholder",
+    "type": "concept",
+    "locked": true,
+    "context": ["general"],
+    "aliases": ["placeholders"]
+  }
+}

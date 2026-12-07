@@ -1,0 +1,7 @@
+{
+  "name": "marketing",
+  "tone": "persuasive",
+  "strategy": "natural",
+  "terminology_mode": "flexible",
+  "additional_instructions": "Adapt the message culturally for the target audience. Prioritize impact and fluency over literal accuracy."
+}

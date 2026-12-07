@@ -1,0 +1,16 @@
+The deployment pipeline handles continuous integration and delivery.
+
+When a developer pushes code to the repository, the harness automatically
+triggers the CI/CD pipeline. The pipeline runs through several stages:
+
+1. Build — compiles the application
+2. Test — runs the test suite
+3. Deploy — pushes to the staging server
+
+If any stage fails, the pipeline stops and sends an alert via email
+to {{ADMIN_EMAIL}}.
+
+For more information, visit https://docs.example.com/pipeline.
+
+The storageState is preserved between runs to maintain authentication.
+Use `npm run deploy` to trigger a manual deployment.

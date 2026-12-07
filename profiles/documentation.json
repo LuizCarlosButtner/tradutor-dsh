@@ -1,0 +1,8 @@
+{
+  "name": "documentation",
+  "tone": "formal",
+  "strategy": "documentation",
+  "terminology_mode": "strict",
+  "preserve_markdown": true,
+  "additional_instructions": "Preserve all formatting, headings, links, and code examples exactly. Translate prose only."
+}

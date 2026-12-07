@@ -1,0 +1,7 @@
+{
+  "name": "general",
+  "tone": "neutral",
+  "strategy": "natural",
+  "terminology_mode": "flexible",
+  "additional_instructions": "Maintain a natural, fluent tone in the target language."
+}

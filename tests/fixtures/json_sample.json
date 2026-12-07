@@ -1,0 +1,17 @@
+{
+  "app": {
+    "name": "DeepSeek Harness",
+    "version": "1.0.0",
+    "description": "A professional translation pipeline"
+  },
+  "settings": {
+    "language": "en",
+    "theme": "dark",
+    "notifications": true
+  },
+  "messages": {
+    "welcome": "Welcome to the application",
+    "error": "An error occurred. Please try again.",
+    "success": "Operation completed successfully"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "hash": "01fca62cfc651f043ad53c1df8e1f9ba97cdef07f07d6731fddf0848d2d85c5b",
+  "input": "The application persists authentication state between browser contexts.\n",
+  "output": "O aplicativo persiste o estado de autenticação entre contextos de navegador.\n",
+  "source": "en",
+  "target": "pt-BR",
+  "profile": "technical",
+  "created_at": 1789344692.742134,
+  "hits": 0
+}

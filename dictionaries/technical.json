@@ -1,0 +1,814 @@
+{
+  "API": {
+    "translation": "API",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["APIs"]
+  },
+  "endpoint": {
+    "translation": "endpoint",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "web"],
+    "aliases": ["endpoints"]
+  },
+  "middleware": {
+    "translation": "middleware",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "web"],
+    "aliases": ["middlewares"]
+  },
+  "deploy": {
+    "translation": "implantação",
+    "type": "action",
+    "locked": false,
+    "context": ["development", "infrastructure"],
+    "aliases": ["deployment", "deploying", "deployed"]
+  },
+  "CI/CD": {
+    "translation": "CI/CD",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["CI", "CD", "continuous integration", "continuous delivery"]
+  },
+  "pipeline": {
+    "translation": "pipeline",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "infrastructure"],
+    "aliases": ["pipelines"]
+  },
+  "harness": {
+    "translation": "harness",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "testing"],
+    "aliases": []
+  },
+  "framework": {
+    "translation": "framework",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["frameworks"]
+  },
+  "library": {
+    "translation": "biblioteca",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["libraries"]
+  },
+  "runtime": {
+    "translation": "runtime",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["runtimes"]
+  },
+  "compiler": {
+    "translation": "compilador",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["compilers"]
+  },
+  "debugger": {
+    "translation": "debugger",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["debuggers"]
+  },
+  "profiler": {
+    "translation": "profiler",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["profilers"]
+  },
+  "linter": {
+    "translation": "linter",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["linters"]
+  },
+  "repository": {
+    "translation": "repositório",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["repositories", "repo", "repos"]
+  },
+  "branch": {
+    "translation": "branch",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["branches"]
+  },
+  "commit": {
+    "translation": "commit",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["commits", "committed", "committing"]
+  },
+  "merge": {
+    "translation": "merge",
+    "type": "action",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["merged", "merging"]
+  },
+  "pull request": {
+    "translation": "pull request",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["pull requests", "PR", "PRs"]
+  },
+  "push": {
+    "translation": "push",
+    "type": "action",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["pushed", "pushing"]
+  },
+  "clone": {
+    "translation": "clone",
+    "type": "action",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["cloned", "cloning"]
+  },
+  "fork": {
+    "translation": "fork",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "git"],
+    "aliases": ["forked", "forking", "forks"]
+  },
+  "release": {
+    "translation": "release",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["releases"]
+  },
+  "rollback": {
+    "translation": "rollback",
+    "type": "action",
+    "locked": true,
+    "context": ["development", "infrastructure"],
+    "aliases": ["rollbacks"]
+  },
+  "hotfix": {
+    "translation": "hotfix",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["hotfixes"]
+  },
+  "patch": {
+    "translation": "correção",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["patches"]
+  },
+  "bug": {
+    "translation": "bug",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["bugs"]
+  },
+  "feature": {
+    "translation": "funcionalidade",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["features"]
+  },
+  "refactor": {
+    "translation": "refatoração",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["refactoring", "refactored"]
+  },
+  "dependency": {
+    "translation": "dependência",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["dependencies"]
+  },
+  "package": {
+    "translation": "pacote",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["packages"]
+  },
+  "module": {
+    "translation": "módulo",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["modules"]
+  },
+  "component": {
+    "translation": "componente",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["components"]
+  },
+  "interface": {
+    "translation": "interface",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["interfaces"]
+  },
+  "class": {
+    "translation": "classe",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["classes"]
+  },
+  "function": {
+    "translation": "função",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["functions"]
+  },
+  "method": {
+    "translation": "método",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["methods"]
+  },
+  "variable": {
+    "translation": "variável",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["variables"]
+  },
+  "constant": {
+    "translation": "constante",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["constants"]
+  },
+  "parameter": {
+    "translation": "parâmetro",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["parameters", "params"]
+  },
+  "argument": {
+    "translation": "argumento",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["arguments", "args"]
+  },
+  "return": {
+    "translation": "retorno",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["returns"]
+  },
+  "callback": {
+    "translation": "callback",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["callbacks"]
+  },
+  "promise": {
+    "translation": "promise",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["promises"]
+  },
+  "async": {
+    "translation": "async",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["asynchronous"]
+  },
+  "await": {
+    "translation": "await",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": []
+  },
+  "thread": {
+    "translation": "thread",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["threads"]
+  },
+  "process": {
+    "translation": "processo",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "infrastructure"],
+    "aliases": ["processes"]
+  },
+  "queue": {
+    "translation": "fila",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["queues"]
+  },
+  "stack": {
+    "translation": "pilha",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["stacks"]
+  },
+  "heap": {
+    "translation": "heap",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": []
+  },
+  "cache": {
+    "translation": "cache",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "infrastructure"],
+    "aliases": ["caches", "caching", "cached"]
+  },
+  "buffer": {
+    "translation": "buffer",
+    "type": "concept",
+    "locked": true,
+    "context": ["development"],
+    "aliases": ["buffers"]
+  },
+  "database": {
+    "translation": "banco de dados",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "infrastructure"],
+    "aliases": ["databases", "DB", "DBs"]
+  },
+  "query": {
+    "translation": "consulta",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "database"],
+    "aliases": ["queries"]
+  },
+  "schema": {
+    "translation": "schema",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "database"],
+    "aliases": ["schemas"]
+  },
+  "migration": {
+    "translation": "migração",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "database"],
+    "aliases": ["migrations"]
+  },
+  "index": {
+    "translation": "índice",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "database"],
+    "aliases": ["indexes", "indices"]
+  },
+  "table": {
+    "translation": "tabela",
+    "type": "concept",
+    "locked": false,
+    "context": ["database"],
+    "aliases": ["tables"]
+  },
+  "record": {
+    "translation": "registro",
+    "type": "concept",
+    "locked": false,
+    "context": ["database"],
+    "aliases": ["records"]
+  },
+  "field": {
+    "translation": "campo",
+    "type": "concept",
+    "locked": false,
+    "context": ["database", "form"],
+    "aliases": ["fields"]
+  },
+  "primary key": {
+    "translation": "chave primária",
+    "type": "concept",
+    "locked": false,
+    "context": ["database"],
+    "aliases": ["primary keys"]
+  },
+  "foreign key": {
+    "translation": "chave estrangeira",
+    "type": "concept",
+    "locked": false,
+    "context": ["database"],
+    "aliases": ["foreign keys"]
+  },
+  "constraint": {
+    "translation": "restrição",
+    "type": "concept",
+    "locked": false,
+    "context": ["database"],
+    "aliases": ["constraints"]
+  },
+  "transaction": {
+    "translation": "transação",
+    "type": "concept",
+    "locked": false,
+    "context": ["database"],
+    "aliases": ["transactions"]
+  },
+  "server": {
+    "translation": "servidor",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["servers"]
+  },
+  "client": {
+    "translation": "cliente",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "infrastructure"],
+    "aliases": ["clients"]
+  },
+  "request": {
+    "translation": "requisição",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "web"],
+    "aliases": ["requests"]
+  },
+  "response": {
+    "translation": "resposta",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "web"],
+    "aliases": ["responses"]
+  },
+  "payload": {
+    "translation": "payload",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "web"],
+    "aliases": ["payloads"]
+  },
+  "token": {
+    "translation": "token",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "security"],
+    "aliases": ["tokens"]
+  },
+  "authentication": {
+    "translation": "autenticação",
+    "type": "concept",
+    "locked": false,
+    "context": ["security"],
+    "aliases": ["auth"]
+  },
+  "authorization": {
+    "translation": "autorização",
+    "type": "concept",
+    "locked": false,
+    "context": ["security"],
+    "aliases": []
+  },
+  "session": {
+    "translation": "sessão",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "security"],
+    "aliases": ["sessions"]
+  },
+  "cookie": {
+    "translation": "cookie",
+    "type": "concept",
+    "locked": true,
+    "context": ["web", "security"],
+    "aliases": ["cookies"]
+  },
+  "encryption": {
+    "translation": "criptografia",
+    "type": "concept",
+    "locked": false,
+    "context": ["security"],
+    "aliases": ["encrypted", "encrypting"]
+  },
+  "hash": {
+    "translation": "hash",
+    "type": "concept",
+    "locked": true,
+    "context": ["development", "security"],
+    "aliases": ["hashes", "hashing"]
+  },
+  "certificate": {
+    "translation": "certificado",
+    "type": "concept",
+    "locked": false,
+    "context": ["security", "infrastructure"],
+    "aliases": ["certificates", "cert", "certs"]
+  },
+  "SSL/TLS": {
+    "translation": "SSL/TLS",
+    "type": "concept",
+    "locked": true,
+    "context": ["security"],
+    "aliases": ["SSL", "TLS"]
+  },
+  "HTTPS": {
+    "translation": "HTTPS",
+    "type": "concept",
+    "locked": true,
+    "context": ["web", "security"],
+    "aliases": []
+  },
+  "DNS": {
+    "translation": "DNS",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "CDN": {
+    "translation": "CDN",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["CDNs"]
+  },
+  "load balancer": {
+    "translation": "balanceador de carga",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["load balancers", "load balancing"]
+  },
+  "proxy": {
+    "translation": "proxy",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["proxies"]
+  },
+  "firewall": {
+    "translation": "firewall",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure", "security"],
+    "aliases": ["firewalls"]
+  },
+  "container": {
+    "translation": "container",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["containers"]
+  },
+  "Docker": {
+    "translation": "Docker",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "Kubernetes": {
+    "translation": "Kubernetes",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["K8s", "k8s"]
+  },
+  "pod": {
+    "translation": "pod",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["pods"]
+  },
+  "cluster": {
+    "translation": "cluster",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["clusters"]
+  },
+  "node": {
+    "translation": "nó",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["nodes"]
+  },
+  "instance": {
+    "translation": "instância",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure", "development"],
+    "aliases": ["instances"]
+  },
+  "serverless": {
+    "translation": "serverless",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure", "cloud"],
+    "aliases": []
+  },
+  "lambda": {
+    "translation": "lambda",
+    "type": "concept",
+    "locked": true,
+    "context": ["cloud"],
+    "aliases": ["lambdas"]
+  },
+  "bucket": {
+    "translation": "bucket",
+    "type": "concept",
+    "locked": true,
+    "context": ["cloud"],
+    "aliases": ["buckets"]
+  },
+  "blob": {
+    "translation": "blob",
+    "type": "concept",
+    "locked": true,
+    "context": ["cloud"],
+    "aliases": ["blobs"]
+  },
+  "storage": {
+    "translation": "armazenamento",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure", "cloud"],
+    "aliases": []
+  },
+  "cloud": {
+    "translation": "nuvem",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "on-premises": {
+    "translation": "local",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["on-premise", "on-prem"]
+  },
+  "microservice": {
+    "translation": "microsserviço",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "infrastructure"],
+    "aliases": ["microservices"]
+  },
+  "monolith": {
+    "translation": "monolito",
+    "type": "concept",
+    "locked": false,
+    "context": ["development"],
+    "aliases": ["monolithic"]
+  },
+  "orchestration": {
+    "translation": "orquestração",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "scaling": {
+    "translation": "escalabilidade",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["scalability", "scale"]
+  },
+  "throughput": {
+    "translation": "throughput",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "latency": {
+    "translation": "latência",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "bandwidth": {
+    "translation": "largura de banda",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "uptime": {
+    "translation": "disponibilidade",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "downtime": {
+    "translation": "indisponibilidade",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "SLA": {
+    "translation": "SLA",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["SLAs", "service level agreement"]
+  },
+  "monitoring": {
+    "translation": "monitoramento",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": []
+  },
+  "logging": {
+    "translation": "logging",
+    "type": "concept",
+    "locked": false,
+    "context": ["development", "infrastructure"],
+    "aliases": ["logs"]
+  },
+  "tracing": {
+    "translation": "tracing",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["traces"]
+  },
+  "alert": {
+    "translation": "alerta",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["alerts", "alerting"]
+  },
+  "incident": {
+    "translation": "incidente",
+    "type": "concept",
+    "locked": false,
+    "context": ["infrastructure"],
+    "aliases": ["incidents"]
+  },
+  "postmortem": {
+    "translation": "postmortem",
+    "type": "concept",
+    "locked": true,
+    "context": ["infrastructure"],
+    "aliases": ["postmortems", "post-mortem"]
+  },
+  "body": {
+    "translation": "corpo",
+    "type": "concept",
+    "locked": false,
+    "context": ["web", "development"],
+    "aliases": []
+  }
+}
